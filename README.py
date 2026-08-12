@@ -1,2 +1,3 @@
 print("Hola Mundo, Soy Martina, y estoy aprendiendo")
-print("Paradigmas de")
+print("Paradigmas de programacion")
+
